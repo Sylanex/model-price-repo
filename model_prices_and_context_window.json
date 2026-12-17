@@ -8896,6 +8896,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_tool_search": true,
+    "supports_video_input": true,
     "supports_vision": true,
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true
