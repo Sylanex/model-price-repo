@@ -333,7 +333,8 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "supports_web_search": true
   },
   "claude-haiku-4-5-20251001": {
     "anthropic_chat_model_config": {
